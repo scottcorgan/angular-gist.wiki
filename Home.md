@@ -1,0 +1,1 @@
+[Cool angular guy](https://github.com/kirillweb)
